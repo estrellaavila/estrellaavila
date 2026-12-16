@@ -1,9 +1,3 @@
-## Hello, I'm Estrella. Aspiring Software Engineer from Dallas, TX ⋆˙⟡
-
-<p align="center">
-  <img src="./malloon-gif.gif" width="180" alt="Cute-coding-cat">
-</p>
-
 <h3 align="center">⊹ ࣪ ˖ Recent Repositories ⊹ ࣪ ˖</h3>
 
 | Repository | Description |
