@@ -4,6 +4,12 @@
   <img src="./malloon-gif.gif" width="180" alt="Cute-coding-cat">
 </p>
 
+<h3 align="center">⊹ ࣪ ˖ Recent Repositories ⊹ ࣪ ˖</h3>
+
+| Repository | Description |
+| :--- | :--- |
+| [TCP Chat Application](https://github.com/estrellaavila/TCP-Chat-Application) | Multithreaded TCP chat application built with Python, supporting 110 concurrent client connections, broadcast and private messaging, and automated integration testing. |
+
 <h3 align="center">⊹ ࣪ ˖ Let's Connect! ⊹ ࣪ ˖ </h3>
 <p align="center">
   <a href="https://www.linkedin.com/in/estrella-avila-campos/">
